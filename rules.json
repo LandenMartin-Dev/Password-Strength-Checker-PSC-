@@ -1,0 +1,5 @@
+[
+    {"islower": "Add lowercase letters."},
+    {"isupper": "Add uppercase letters."},
+    {"isdigit": "Add numbers."}
+]
